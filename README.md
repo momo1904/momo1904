@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mohamed Ehab 👋
 
-<!--
-**momo1904/momo1904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Artificial Intelligence student at **May University in Cairo**, Egypt.
 
-Here are some ideas to get you started:
+I build software and automation tools, and I create tech content and videos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 💻 Programming & automation — Python, JavaScript
+- 🌐 Web development
+- 🎬 Video editing & motion content — Remotion, YouTube
+
+## Featured projects
+
+- **[Token Launch Radar](https://github.com/momo1904/token-launch-radar)** — research dashboard that ranks tokenless crypto protocols by implied launch value, built on a sealed DefiLlama snapshot
+- **Café Shaarawy website** — Arabic RTL café site with an interactive menu, cart, and live open-now status
+
+## Connect
+
+- YouTube: [MomoCodes](https://www.youtube.com/@MomoCodes1)
+- LinkedIn: [Mohamed Ehab](https://www.linkedin.com/in/eng-mohamed-ehab-b860073a7/)
